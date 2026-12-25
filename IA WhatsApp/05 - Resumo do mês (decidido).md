@@ -18,3 +18,7 @@ O dono escolhe, nas configurações:
    "Sem valor: cadastre o valor médio por tipo ou marque o valor nas consultas."
 
 Pode misturar: consulta com valor marcado usa o valor marcado; sem valor usa a média; sem média, entra no aviso.
+
+## Ver a qualquer hora
+- Botão **"Ver estimativa"** na agenda (e em cada item do resumo): mostra na hora como está o mês **até hoje** e a **projeção até o fim do mês**.
+- Também pelo WhatsApp do dono: mandar **RESUMO** e a Clara responde com os números do mês até agora.
