@@ -1,0 +1,20 @@
+# Planos da Clara (decidido em dez/2026)
+
+Igual plano de celular, mas a Clara **nunca corta** o atendimento.
+
+| Plano | Preço (a testar) | Limite por mês |
+|---|---|---|
+| Básico | R$ 149 | 300 conversas |
+| Profissional | R$ 249 | 800 conversas + lembretes |
+| Clínica | R$ 399 | 2.000 conversas, vários profissionais |
+| Pacote extra | R$ 39 | +200 conversas |
+
+- **Conversa** = um paciente falando com a Clara num dia (não importa quantas mensagens).
+- Aviso ao dono com 80% usado, oferecendo pacote extra.
+- Passou do limite: a Clara **continua atendendo**; cobra o extra depois ou sobe de plano.
+- Urgência nunca conta nem para.
+- Quadro **"Meu plano"** na agenda online (barrinha tipo "gigas" + botão comprar mais).
+- Painel do administrador: uso e custo de cada cliente.
+- Pagamento depois: Asaas ou Mercado Pago (Pix, cartão, boleto).
+- Custo estimado: ~R$ 0,05–0,08 por conversa (IA + lembretes) + servidor.
+- **Antes de construir:** medir conversas e custo reais no piloto do consultório para acertar os limites.
