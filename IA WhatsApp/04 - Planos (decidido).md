@@ -22,3 +22,12 @@ Igual plano de celular, mas a Clara **nunca corta** o atendimento.
 ## Cobrança (decidido)
 - No começo: **Pix direto** na conta do Luiz (sem taxa). Controle manual de quem pagou.
 - Com uns 15–20 clientes: avaliar cobrança automática (Asaas ou Mercado Pago, ~R$ 1–3 por boleto/Pix; cartão ~3–5%).
+
+## Regra de pagamento (decidido e já no sistema)
+- Pagou, funciona. Não pagou, a assistente pausa.
+- Aviso ao dono 3 dias antes e no dia do vencimento.
+- 3 dias de tolerância; depois disso a assistente para de responder os clientes (as mensagens continuam chegando no WhatsApp do negócio).
+- Marcou como pago no painel do administrador: ela volta na hora e o dono recebe "Pagamento confirmado".
+- Cliente novo: o primeiro mês vence no dia em que entrou.
+- Cortesia (como o consultório da mãe) nunca pausa.
+- Falta: colocar sua chave Pix em `negocio.yaml` para ir junto nos avisos.
