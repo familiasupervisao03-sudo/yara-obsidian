@@ -18,3 +18,7 @@ Igual plano de celular, mas a Clara **nunca corta** o atendimento.
 - Pagamento depois: Asaas ou Mercado Pago (Pix, cartão, boleto).
 - Custo estimado: ~R$ 0,05–0,08 por conversa (IA + lembretes) + servidor.
 - **Antes de construir:** medir conversas e custo reais no piloto do consultório para acertar os limites.
+
+## Cobrança (decidido)
+- No começo: **Pix direto** na conta do Luiz (sem taxa). Controle manual de quem pagou.
+- Com uns 15–20 clientes: avaliar cobrança automática (Asaas ou Mercado Pago, ~R$ 1–3 por boleto/Pix; cartão ~3–5%).
