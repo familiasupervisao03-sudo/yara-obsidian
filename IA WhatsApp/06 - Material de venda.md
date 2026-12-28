@@ -59,3 +59,16 @@ Está privada até você tocar em **Compartilhar → Qualquer pessoa com o link*
 | | | | | | | |
 
 **Meta:** 3 ou mais "sim" → vale lançar assim que o CNPJ sair.
+
+## Para fazer depois (combinado)
+- [ ] **Planilha de prospecção**: nome, cidade, telefone, Instagram, se respondeu de noite, status, próximo passo.
+- [ ] **Mensagens prontas**: direct do Instagram para donos de negócio e convite para contadores parceiros (comissão por indicação).
+- [ ] **Roteiro do vídeo de 1 minuto**: conversa da Clara no celular + agenda + resumo do mês.
+
+### Ideias para crescer além de Cedro
+- Cidades vizinhas para visitar: Iguatu, Icó, Várzea Alegre, Lavras da Mangabeira, Crajubar (Juazeiro, Crato, Barbalha).
+- Prospectar pelo Google Maps e Instagram (poucas por dia, uma a uma; nada de mensagem em massa).
+- Teste: mandar "quanto custa?" às 22h e usar a demora na conversa de venda.
+- Nicho: virar "a assistente de WhatsApp para dentistas".
+- Parceiros: contadores, vendedores de produtos odontológicos, protéticos, agências pequenas.
+- Indicação: cliente que indicar ganha 1 mês grátis (dá para fazer com "grátis até" no painel).
