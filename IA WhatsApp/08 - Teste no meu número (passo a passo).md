@@ -30,3 +30,11 @@
 - Doutora responde SIM/NAO; assume a conversa e manda DEVOLVER.
 - Lembrete 1 h antes; resumo das 19h.
 - Anotar tudo que ficou estranho e mandar para o Claude.
+
+## Onde paramos (01/01/2027)
+- Portfólio antigo "Titan assistente pessoal" está **bloqueado** (não deixa adicionar número). Apps "Clara" e "Titan(01)" estão nele: não usar.
+- Criado portfólio novo **Clara atendimento** (falta ligar a autenticação de dois fatores).
+- Criado app novo **Clara atendimento** dentro dele.
+- Ao pedir o código do 98142-2707 deu **"too_recent"** (cedo demais). Esperar algumas horas e tentar **uma vez** (SMS ou ligação). Não ficar repetindo.
+- Próximo: código → Phone number ID → publicar o app (precisa do link de privacidade) → ligar a Clara no notebook.
+- Para vender: Coexistência (app + Clara no mesmo número) exige virar Provedor de Tecnologia = verificar empresa (CNPJ).
